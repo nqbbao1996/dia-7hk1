@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Luyện tập Địa lí: Châu Âu và Châu Á</title>
+  <meta name="description" content="Trắc nghiệm luyện tập Địa lí về châu Âu và châu Á. Biết đúng sai ngay sau mỗi câu, câu hỏi và đáp án xáo trộn mỗi lượt làm.">
+  <meta name="theme-color" content="#10212F">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- Màn hình bắt đầu -->
+    <section id="screen-start" class="screen">
+      <p class="kicker">Địa lí · Luyện tập</p>
+      <h1 class="title">Châu Âu và Châu Á</h1>
+      <p class="lead">
+        <span id="total-count">15</span> câu trắc nghiệm. Chọn một đáp án là biết ngay đúng hay sai.
+        Mỗi lượt làm, thứ tự câu hỏi và đáp án đều được xáo trộn.
+      </p>
+      <button id="btn-start" class="btn primary big" type="button">Bắt đầu làm bài</button>
+    </section>
+
+    <!-- Màn hình làm bài -->
+    <section id="screen-quiz" class="screen" hidden>
+      <header class="quiz-head">
+        <div class="quiz-meta">
+          <span id="counter" class="counter">Câu 1/15</span>
+          <span id="score" class="score">Đúng 0</span>
+          <button id="btn-quit" class="link" type="button">Dừng bài</button>
+        </div>
+        <div id="progress" class="progress" aria-hidden="true"></div>
+      </header>
+
+      <h2 id="question" class="question"></h2>
+      <div id="options" class="options" role="group" aria-labelledby="question"></div>
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <div class="actionbar">
+        <button id="btn-next" class="btn primary" type="button" hidden>Câu tiếp theo</button>
+      </div>
+    </section>
+
+    <!-- Màn hình kết quả -->
+    <section id="screen-result" class="screen" hidden>
+      <p class="kicker">Kết quả</p>
+      <h2 class="score-big"><span id="result-score">0</span><span class="of">/<span id="result-total">0</span></span></h2>
+      <p id="result-msg" class="lead"></p>
+
+      <div id="wrong-wrap" class="wrong-wrap" hidden>
+        <h3 class="wrong-title">Các câu cần xem lại</h3>
+        <ol id="wrong-list" class="wrong-list"></ol>
+      </div>
+
+      <div class="result-actions">
+        <button id="btn-retry-all" class="btn primary" type="button">Làm lại toàn bộ (xáo trộn)</button>
+        <button id="btn-retry-wrong" class="btn secondary" type="button" hidden>Chỉ làm lại câu sai</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="data/questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
