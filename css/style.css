@@ -79,6 +79,19 @@ body {
 
 :focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
 
+/* Subject picker */
+.subjects { display: grid; gap: .85rem; }
+.subject {
+  appearance: none; text-align: left; cursor: pointer; width: 100%;
+  background: var(--surface); color: var(--ink);
+  border: 2px solid var(--line); border-radius: var(--radius);
+  padding: 1.1rem 1.25rem; font: inherit;
+  transition: border-color .15s, background-color .15s;
+}
+.subject:hover { border-color: var(--brand); background: var(--brand-soft); }
+.subject .name { display: block; font: 600 1.25rem var(--font-head); }
+.subject .meta { display: block; color: var(--muted); font-size: .95rem; margin-top: .2rem; }
+
 /* Quiz header */
 .quiz-head { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: .75rem 0 .5rem; }
 .quiz-meta { display: flex; align-items: baseline; gap: 1rem; margin-bottom: .6rem; }

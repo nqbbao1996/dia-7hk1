@@ -1,13 +1,17 @@
 (function () {
   "use strict";
 
-  var BANK = Array.isArray(window.QUESTIONS) ? window.QUESTIONS : [];
+  var SUBJECTS = [
+    { id: "dia", name: "Địa lí", topic: "Châu Âu và Châu Á", bank: window.QUESTIONS },
+    { id: "gdcd", name: "Giáo dục công dân", topic: "Học tập tự giác, giữ chữ tín, di sản văn hóa", bank: window.QUESTIONS_GDCD }
+  ].map(function (s) { s.bank = Array.isArray(s.bank) ? s.bank : []; return s; });
+  var BANK = [];
   var LETTERS = ["A", "B", "C", "D", "E", "F"];
 
   var $ = function (sel) { return document.querySelector(sel); };
   var el = {
-    start: $("#screen-start"), quiz: $("#screen-quiz"), result: $("#screen-result"),
-    totalCount: $("#total-count"),
+    subject: $("#screen-subject"), subjectList: $("#subject-list"),
+    quiz: $("#screen-quiz"), result: $("#screen-result"),
     counter: $("#counter"), score: $("#score"), progress: $("#progress"),
     question: $("#question"), options: $("#options"), feedback: $("#feedback"),
     next: $("#btn-next"),
@@ -38,7 +42,7 @@
   }
 
   function show(screen) {
-    [el.start, el.quiz, el.result].forEach(function (s) { s.hidden = (s !== screen); });
+    [el.subject, el.quiz, el.result].forEach(function (s) { s.hidden = (s !== screen); });
     window.scrollTo(0, 0);
   }
 
@@ -179,11 +183,24 @@
   }
 
   /* ---------- Sự kiện ---------- */
-  el.totalCount.textContent = BANK.length;
-  $("#btn-start").addEventListener("click", function () { startRound(BANK); });
+  function selectSubject(s) {
+    BANK = s.bank;
+    startRound(BANK);
+  }
+  SUBJECTS.forEach(function (s) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "subject";
+    b.innerHTML = '<span class="name"></span><span class="meta"></span>';
+    b.querySelector(".name").textContent = s.name;
+    b.querySelector(".meta").textContent = s.topic + " · " + s.bank.length + " câu";
+    b.addEventListener("click", function () { selectSubject(s); });
+    el.subjectList.appendChild(b);
+  });
+  $("#btn-home").addEventListener("click", function () { show(el.subject); });
+  show(el.subject);
   el.next.addEventListener("click", next);
   $("#btn-quit").addEventListener("click", function () {
-    if (window.confirm("Dừng bài và quay về màn hình đầu? Kết quả hiện tại sẽ không được lưu.")) show(el.start);
+    if (window.confirm("Dừng bài và quay về màn hình chọn môn? Kết quả hiện tại sẽ không được lưu.")) show(el.subject);
   });
   el.retryAll.addEventListener("click", function () { startRound(BANK); });
   el.retryWrong.addEventListener("click", function () {
