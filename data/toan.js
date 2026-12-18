@@ -196,13 +196,13 @@ window.QUESTIONS_TOAN = [
     "id": 17,
     "question": "Cho ΔABC ≅ ΔDEF. Khẳng định nào sau đây là ĐÚNG?",
     "options": {
-      "A": "AB = DE và B̂ = Ê",
-      "B": "AC = EF và Â = D̂",
-      "C": "BC = DE và Ĉ = F̂",
-      "D": "AB = DF và B̂ = F̂"
+      "A": "AB = DE và góc B = góc E",
+      "B": "AC = EF và góc A = góc D",
+      "C": "BC = DE và góc C = góc F",
+      "D": "AB = DF và góc B = góc F"
     },
     "answer": "A",
-    "explanation": "Vì ΔABC ≅ ΔDEF nên các cạnh và góc tương ứng bằng nhau: AB = DE và B̂ = Ê."
+    "explanation": "Vì ΔABC ≅ ΔDEF nên các cạnh và góc tương ứng bằng nhau: AB = DE và góc B = góc E."
   },
   {
     "id": 18,
@@ -218,19 +218,19 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 19,
-    "question": "Cho ΔABC và ΔMNP có AB = MN, B̂ = N̂. Cần thêm điều kiện nào để ΔABC ≅ ΔMNP theo trường hợp (c.g.c)?",
+    "question": "Cho ΔABC và ΔMNP có AB = MN, góc B = góc N. Cần thêm điều kiện nào để ΔABC ≅ ΔMNP theo trường hợp (c.g.c)?",
     "options": {
       "A": "AC = MP",
-      "B": "Ĉ = P̂",
-      "C": "Â = M̂",
+      "B": "Góc C = góc P",
+      "C": "Góc A = góc M",
       "D": "BC = NP"
     },
     "answer": "D",
-    "explanation": "Để hai tam giác bằng nhau theo trường hợp (c.g.c) với AB = MN và B̂ = N̂, cần thêm cặp cạnh kề còn lại bằng nhau là BC = NP."
+    "explanation": "Để hai tam giác bằng nhau theo trường hợp (c.g.c) với AB = MN và góc B = góc N, cần thêm cặp cạnh kề còn lại bằng nhau là BC = NP."
   },
   {
     "id": 20,
-    "question": "Cho ΔABC vuông tại A và ΔDEF vuông tại D có BC = EF, B̂ = Ê. Hai tam giác bằng nhau theo trường hợp nào?",
+    "question": "Cho ΔABC vuông tại A và ΔDEF vuông tại D có BC = EF, góc B = góc E. Hai tam giác bằng nhau theo trường hợp nào?",
     "options": {
       "A": "Cạnh góc vuông – góc nhọn kề",
       "B": "Cạnh huyền – góc nhọn",
@@ -238,11 +238,11 @@ window.QUESTIONS_TOAN = [
       "D": "Hai cạnh góc vuông"
     },
     "answer": "B",
-    "explanation": "Hai tam giác vuông có cạnh huyền BC = EF và góc nhọn B̂ = Ê nên bằng nhau theo trường hợp cạnh huyền – góc nhọn."
+    "explanation": "Hai tam giác vuông có cạnh huyền BC = EF và góc nhọn B = góc E nên bằng nhau theo trường hợp cạnh huyền – góc nhọn."
   },
   {
     "id": 21,
-    "question": "Cho tam giác MNP cân tại M. Biết góc ở đáy P̂ = 70°. Số đo góc N̂ ở đáy còn lại là:",
+    "question": "Cho tam giác MNP cân tại M. Biết góc ở đáy P = 70°. Số đo góc N ở đáy còn lại là:",
     "options": {
       "A": "70°",
       "B": "110°",
@@ -250,11 +250,11 @@ window.QUESTIONS_TOAN = [
       "D": "40°"
     },
     "answer": "A",
-    "explanation": "Trong tam giác cân tại M, hai góc ở đáy bằng nhau nên N̂ = P̂ = 70°."
+    "explanation": "Trong tam giác cân tại M, hai góc ở đáy bằng nhau nên góc N = góc P = 70°."
   },
   {
     "id": 22,
-    "question": "Cho tam giác ABC cân tại A có Â = 50°. Số đo góc ở đáy B̂ là:",
+    "question": "Cho tam giác ABC cân tại A có góc A = 50°. Số đo góc ở đáy B là:",
     "options": {
       "A": "130°",
       "B": "65°",
@@ -262,7 +262,7 @@ window.QUESTIONS_TOAN = [
       "D": "80°"
     },
     "answer": "B",
-    "explanation": "Vì ΔABC cân tại A nên B̂ = Ĉ = (180° − 50°) / 2 = 65°."
+    "explanation": "Vì ΔABC cân tại A nên góc B = góc C = (180° − 50°) / 2 = 65°."
   },
   {
     "id": 23,
@@ -338,7 +338,7 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 29,
-    "question": "Cho hai tam giác vuông ΔABC (Â = 90°) và ΔDEF (D̂ = 90°) có cạnh huyền BC = EF và cạnh góc vuông AB = DE. Hai tam giác này bằng nhau theo trường hợp nào?",
+    "question": "Cho hai tam giác vuông ΔABC (góc A = 90°) và ΔDEF (góc D = 90°) có cạnh huyền BC = EF và cạnh góc vuông AB = DE. Hai tam giác này bằng nhau theo trường hợp nào?",
     "options": {
       "A": "Cạnh huyền – góc nhọn.",
       "B": "Hai cạnh góc vuông.",
@@ -350,7 +350,7 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 30,
-    "question": "Tam giác MNP cân tại M có N̂ = 65°. Số đo của góc P bằng:",
+    "question": "Tam giác MNP cân tại M có góc N = 65°. Số đo của góc P bằng:",
     "options": {
       "A": "50°",
       "B": "130°",
@@ -358,6 +358,6 @@ window.QUESTIONS_TOAN = [
       "D": "65°"
     },
     "answer": "D",
-    "explanation": "Vì ΔMNP cân tại M nên hai góc ở đáy bằng nhau: P̂ = N̂ = 65°."
+    "explanation": "Vì ΔMNP cân tại M nên hai góc ở đáy bằng nhau: góc P = góc N = 65°."
   }
 ];
