@@ -181,6 +181,7 @@ body {
 .wrong-list .q { margin: 0 0 .3rem; font-weight: 600; }
 .wrong-list .a { margin: 0; color: var(--ok); font-weight: 500; }
 .wrong-list .a span { color: var(--muted); }
+.wrong-list .e { margin: 0; color: var(--ok); font-weight: 500; }
 
 .result-actions { display: grid; gap: .75rem; }
 

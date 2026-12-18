@@ -3,7 +3,9 @@
 
   var SUBJECTS = [
     { id: "dia", name: "Địa lí", topic: "Châu Âu và Châu Á", bank: window.QUESTIONS },
-    { id: "gdcd", name: "Giáo dục công dân", topic: "Học tập tự giác, giữ chữ tín, di sản văn hóa", bank: window.QUESTIONS_GDCD }
+    { id: "gdcd", name: "Giáo dục công dân", topic: "Học tập tự giác, giữ chữ tín, di sản văn hóa", bank: window.QUESTIONS_GDCD },
+    { id: "su", name: "Lịch sử", topic: "Lịch sử", bank: window.QUESTIONS_SU },
+    { id: "toan", name: "Toán", topic: "Toán", bank: window.QUESTIONS_TOAN }
   ].map(function (s) { s.bank = Array.isArray(s.bank) ? s.bank : []; return s; });
   var BANK = [];
   var LETTERS = ["A", "B", "C", "D", "E", "F"];
@@ -37,7 +39,7 @@
     return shuffle(questions).map(function (q) {
       var opts = Object.keys(q.options).map(function (k) { return { key: k, text: q.options[k] }; });
       if (q.shuffleOptions !== false) opts = shuffle(opts);
-      return { id: q.id, text: q.question, options: opts, answerKey: q.answer };
+      return { id: q.id, text: q.question, options: opts, answerKey: q.answer, explanation: q.explanation };
     });
   }
 
@@ -126,7 +128,7 @@
       el.feedback.className = "feedback bad";
       el.feedback.innerHTML = 'Chưa đúng.<span class="detail"></span>';
       el.feedback.querySelector(".detail").textContent =
-        "Đáp án đúng là " + LETTERS[correctIndex] + ". " + q.options[correctIndex].text;
+        q.explanation || ("Đáp án đúng là " + LETTERS[correctIndex] + ". " + q.options[correctIndex].text);
     }
 
     el.score.textContent = "Đúng " + state.score;
@@ -170,9 +172,15 @@
       var q = BANK.filter(function (x) { return x.id === id; })[0];
       if (!q) return;
       var li = document.createElement("li");
-      li.innerHTML = '<p class="q"></p><p class="a"><span>Đáp án đúng: </span><b></b></p>';
+      li.innerHTML = '<p class="q"></p><p class="a"><span>Đáp án đúng: </span><b></b></p><p class="e"></p>';
       li.querySelector(".q").textContent = q.question;
-      li.querySelector("b").textContent = q.options[q.answer];
+      if (q.explanation) {
+        li.querySelector(".a").hidden = true;
+        li.querySelector(".e").textContent = q.explanation;
+      } else {
+        li.querySelector(".e").hidden = true;
+        li.querySelector("b").textContent = q.options[q.answer];
+      }
       el.wrongList.appendChild(li);
     });
 
