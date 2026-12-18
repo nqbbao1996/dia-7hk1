@@ -16,22 +16,22 @@ window.QUESTIONS_TOAN = [
     "id": 2,
     "question": "Số nào sau đây là số vô tỉ (I)?",
     "options": {
-      "A": "-5/7",
+      "A": "−5/7",
       "B": "√16",
       "C": "√7",
       "D": "0,15"
     },
     "answer": "C",
-    "explanation": "√7 là số thập phân vô hạn không tuần hoàn nên là số vô tỉ (còn -5/7, √16 = 4 và 0,15 đều là số hữu tỉ)."
+    "explanation": "√7 là số thập phân vô hạn không tuần hoàn nên là số vô tỉ (còn −5/7, √16 = 4 và 0,15 đều là số hữu tỉ)."
   },
   {
     "id": 3,
     "question": "Kết quả của phép tính căn bậc hai số học √121 là:",
     "options": {
       "A": "11",
-      "B": "-11",
+      "B": "−11",
       "C": "121",
-      "D": "11 và -11"
+      "D": "11 và −11"
     },
     "answer": "A",
     "explanation": "Căn bậc hai số học của 121 là số không âm có bình phương bằng 121, nên √121 = 11."
@@ -40,49 +40,49 @@ window.QUESTIONS_TOAN = [
     "id": 4,
     "question": "Khẳng định nào sau đây là ĐÚNG?",
     "options": {
-      "A": "|-3,5| = -3,5",
-      "B": "|-7,5| = 5",
-      "C": "|-2,5| = 0",
-      "D": "|-9,5| = 9,5"
+      "A": "|−3,5| = −3,5",
+      "B": "|−7,5| = 5",
+      "C": "|−2,5| = 0",
+      "D": "|−9,5| = 9,5"
     },
     "answer": "D",
-    "explanation": "Giá trị tuyệt đối của một số luôn không âm, do đó |-9,5| = 9,5."
+    "explanation": "Giá trị tuyệt đối của một số luôn không âm, do đó |−9,5| = 9,5."
   },
   {
     "id": 5,
-    "question": "Khẳng định nào sau đây là SAI về tập hợp số thực R?",
+    "question": "Khẳng định nào sau đây là SAI về tập hợp số thực ℝ?",
     "options": {
       "A": "Số 0 là số thực.",
       "B": "Số vô tỉ không phải là số thực.",
-      "C": "Số đối của √5 là -√5.",
+      "C": "Số đối của √5 là −√5.",
       "D": "Mọi số hữu tỉ đều là số thực."
     },
     "answer": "B",
-    "explanation": "Tập hợp số thực R bao gồm cả số hữu tỉ và số vô tỉ, nên nói số vô tỉ không phải là số thực là sai."
+    "explanation": "Tập hợp số thực ℝ bao gồm cả số hữu tỉ và số vô tỉ, nên nói số vô tỉ không phải là số thực là sai."
   },
   {
     "id": 6,
-    "question": "Giá trị của biểu thức M = √36 - |-4| bằng:",
+    "question": "Giá trị của biểu thức M = √36 − |−4| bằng:",
     "options": {
       "A": "10",
       "B": "2",
-      "C": "-2",
+      "C": "−2",
       "D": "32"
     },
     "answer": "B",
-    "explanation": "Ta có M = √36 - |-4| = 6 - 4 = 2."
+    "explanation": "Ta có M = √36 − |−4| = 6 − 4 = 2."
   },
   {
     "id": 7,
     "question": "Cho biết |x| = 4,5. Giá trị của x là:",
     "options": {
       "A": "x = 4,5",
-      "B": "x = -4,5",
-      "C": "x = 4,5 hoặc x = -4,5",
+      "B": "x = −4,5",
+      "C": "x = 4,5 hoặc x = −4,5",
       "D": "x = 0"
     },
     "answer": "C",
-    "explanation": "Vì |4,5| = 4,5 và |-4,5| = 4,5 nên x = 4,5 hoặc x = -4,5."
+    "explanation": "Vì |4,5| = 4,5 và |−4,5| = 4,5 nên x = 4,5 hoặc x = −4,5."
   },
   {
     "id": 8,
@@ -110,15 +110,15 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 10,
-    "question": "Cho số thực x không âm thỏa mãn x² - 1 = 8. Giá trị của x là:",
+    "question": "Cho số thực x không âm thỏa mãn x² − 1 = 8. Giá trị của x là:",
     "options": {
       "A": "3",
-      "B": "-3",
+      "B": "−3",
       "C": "9",
-      "D": "3 và -3"
+      "D": "3 và −3"
     },
     "answer": "A",
-    "explanation": "x² - 1 = 8 ⇒ x² = 9. Vì x không âm (x ≥ 0) nên x = 3."
+    "explanation": "x² − 1 = 8 ⇒ x² = 9. Vì x không âm (x ≥ 0) nên x = 3."
   },
   {
     "id": 11,
@@ -194,19 +194,19 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 17,
-    "question": "Cho ΔABC = ΔDEF. Khẳng định nào sau đây là ĐÚNG?",
+    "question": "Cho ΔABC ≅ ΔDEF. Khẳng định nào sau đây là ĐÚNG?",
     "options": {
-      "A": "AB = DE và ∠B = ∠E",
-      "B": "AC = EF và ∠A = ∠D",
-      "C": "BC = DE và ∠C = ∠F",
-      "D": "AB = DF và ∠B = ∠F"
+      "A": "AB = DE và B̂ = Ê",
+      "B": "AC = EF và Â = D̂",
+      "C": "BC = DE và Ĉ = F̂",
+      "D": "AB = DF và B̂ = F̂"
     },
     "answer": "A",
-    "explanation": "Vì ΔABC = ΔDEF nên các cạnh và góc tương ứng bằng nhau: AB = DE và ∠B = ∠E."
+    "explanation": "Vì ΔABC ≅ ΔDEF nên các cạnh và góc tương ứng bằng nhau: AB = DE và B̂ = Ê."
   },
   {
     "id": 18,
-    "question": "Cho ΔABC = ΔMNP. Biết AB = 6 cm, BC = 8 cm, AC = 10 cm. Độ dài cạnh MP tương ứng là:",
+    "question": "Cho ΔABC ≅ ΔMNP. Biết AB = 6 cm, BC = 8 cm, AC = 10 cm. Độ dài cạnh MP tương ứng là:",
     "options": {
       "A": "6 cm",
       "B": "8 cm",
@@ -214,35 +214,35 @@ window.QUESTIONS_TOAN = [
       "D": "14 cm"
     },
     "answer": "C",
-    "explanation": "Vì ΔABC = ΔMNP nên cạnh MP tương ứng bằng cạnh AC = 10 cm."
+    "explanation": "Vì ΔABC ≅ ΔMNP nên cạnh MP tương ứng bằng cạnh AC = 10 cm."
   },
   {
     "id": 19,
-    "question": "Cho ΔABC và ΔMNP có AB = MN, ∠B = ∠N. Cần thêm điều kiện nào để ΔABC = ΔMNP theo trường hợp (c.g.c)?",
+    "question": "Cho ΔABC và ΔMNP có AB = MN, B̂ = N̂. Cần thêm điều kiện nào để ΔABC ≅ ΔMNP theo trường hợp (c.g.c)?",
     "options": {
       "A": "AC = MP",
-      "B": "∠C = ∠P",
-      "C": "∠A = ∠M",
+      "B": "Ĉ = P̂",
+      "C": "Â = M̂",
       "D": "BC = NP"
     },
     "answer": "D",
-    "explanation": "Để hai tam giác bằng nhau theo trường hợp (c.g.c) với AB = MN và ∠B = ∠N, cần thêm cặp cạnh kề còn lại bằng nhau là BC = NP."
+    "explanation": "Để hai tam giác bằng nhau theo trường hợp (c.g.c) với AB = MN và B̂ = N̂, cần thêm cặp cạnh kề còn lại bằng nhau là BC = NP."
   },
   {
     "id": 20,
-    "question": "Cho ΔABC vuông tại A và ΔDEF vuông tại D có BC = EF, ∠B = ∠E. Hai tam giác bằng nhau theo trường hợp nào?",
+    "question": "Cho ΔABC vuông tại A và ΔDEF vuông tại D có BC = EF, B̂ = Ê. Hai tam giác bằng nhau theo trường hợp nào?",
     "options": {
-      "A": "Cạnh góc vuông - góc nhọn kề",
-      "B": "Cạnh huyền - góc nhọn",
-      "C": "Cạnh huyền - cạnh góc vuông",
+      "A": "Cạnh góc vuông – góc nhọn kề",
+      "B": "Cạnh huyền – góc nhọn",
+      "C": "Cạnh huyền – cạnh góc vuông",
       "D": "Hai cạnh góc vuông"
     },
     "answer": "B",
-    "explanation": "Hai tam giác vuông có cạnh huyền BC = EF và góc nhọn ∠B = ∠E nên bằng nhau theo trường hợp cạnh huyền - góc nhọn."
+    "explanation": "Hai tam giác vuông có cạnh huyền BC = EF và góc nhọn B̂ = Ê nên bằng nhau theo trường hợp cạnh huyền – góc nhọn."
   },
   {
     "id": 21,
-    "question": "Cho tam giác MNP cân tại M. Biết góc ở đáy ∠P = 70°. Số đo góc ∠N ở đáy còn lại là:",
+    "question": "Cho tam giác MNP cân tại M. Biết góc ở đáy P̂ = 70°. Số đo góc N̂ ở đáy còn lại là:",
     "options": {
       "A": "70°",
       "B": "110°",
@@ -250,11 +250,11 @@ window.QUESTIONS_TOAN = [
       "D": "40°"
     },
     "answer": "A",
-    "explanation": "Trong tam giác cân tại M, hai góc ở đáy bằng nhau nên ∠N = ∠P = 70°."
+    "explanation": "Trong tam giác cân tại M, hai góc ở đáy bằng nhau nên N̂ = P̂ = 70°."
   },
   {
     "id": 22,
-    "question": "Cho tam giác ABC cân tại A có ∠A = 50°. Số đo góc ở đáy ∠B là:",
+    "question": "Cho tam giác ABC cân tại A có Â = 50°. Số đo góc ở đáy B̂ là:",
     "options": {
       "A": "130°",
       "B": "65°",
@@ -262,7 +262,7 @@ window.QUESTIONS_TOAN = [
       "D": "80°"
     },
     "answer": "B",
-    "explanation": "Vì ΔABC cân tại A nên ∠B = ∠C = (180° - 50°) / 2 = 65°."
+    "explanation": "Vì ΔABC cân tại A nên B̂ = Ĉ = (180° − 50°) / 2 = 65°."
   },
   {
     "id": 23,
@@ -304,10 +304,10 @@ window.QUESTIONS_TOAN = [
     "id": 26,
     "question": "Giá trị tuyệt đối của số thực √5 là:",
     "options": {
-      "A": "-5",
+      "A": "−5",
       "B": "5",
       "C": "√5",
-      "D": "-√5"
+      "D": "−√5"
     },
     "answer": "C",
     "explanation": "Vì √5 > 0 nên giá trị tuyệt đối của √5 là chính nó: |√5| = √5."
@@ -338,7 +338,7 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 29,
-    "question": "Cho hai tam giác vuông ΔABC (∠A = 90°) và ΔDEF (∠D = 90°) có cạnh huyền BC = EF và cạnh góc vuông AB = DE. Hai tam giác này bằng nhau theo trường hợp nào?",
+    "question": "Cho hai tam giác vuông ΔABC (Â = 90°) và ΔDEF (D̂ = 90°) có cạnh huyền BC = EF và cạnh góc vuông AB = DE. Hai tam giác này bằng nhau theo trường hợp nào?",
     "options": {
       "A": "Cạnh huyền – góc nhọn.",
       "B": "Hai cạnh góc vuông.",
@@ -350,7 +350,7 @@ window.QUESTIONS_TOAN = [
   },
   {
     "id": 30,
-    "question": "Tam giác MNP cân tại M có ∠N = 65°. Số đo của góc P bằng:",
+    "question": "Tam giác MNP cân tại M có N̂ = 65°. Số đo của góc P bằng:",
     "options": {
       "A": "50°",
       "B": "130°",
@@ -358,6 +358,6 @@ window.QUESTIONS_TOAN = [
       "D": "65°"
     },
     "answer": "D",
-    "explanation": "Vì ΔMNP cân tại M nên hai góc ở đáy bằng nhau: ∠P = ∠N = 65°."
+    "explanation": "Vì ΔMNP cân tại M nên hai góc ở đáy bằng nhau: P̂ = N̂ = 65°."
   }
 ];
