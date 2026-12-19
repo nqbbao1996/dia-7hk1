@@ -44,7 +44,7 @@
   }
 
   function show(screen) {
-    [el.subject, el.quiz, el.result].forEach(function (s) { s.hidden = (s !== screen); });
+    [el.subject, el.quiz, el.result].forEach(function (s) { if (s) s.hidden = (s !== screen); });
     window.scrollTo(0, 0);
   }
 
@@ -195,20 +195,29 @@
     BANK = s.bank;
     startRound(BANK);
   }
-  SUBJECTS.forEach(function (s) {
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "subject";
-    b.innerHTML = '<span class="name"></span><span class="meta"></span>';
-    b.querySelector(".name").textContent = s.name;
-    b.querySelector(".meta").textContent = s.topic + " · " + s.bank.length + " câu";
-    b.addEventListener("click", function () { selectSubject(s); });
-    el.subjectList.appendChild(b);
-  });
-  $("#btn-home").addEventListener("click", function () { show(el.subject); });
-  show(el.subject);
+  if (window.DIRECT_SUBJECT) {
+    BANK = Array.isArray(window.DIRECT_SUBJECT.bank) ? window.DIRECT_SUBJECT.bank : [];
+    startRound(BANK);
+  } else {
+    SUBJECTS.forEach(function (s) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "subject";
+      b.innerHTML = '<span class="name"></span><span class="meta"></span>';
+      b.querySelector(".name").textContent = s.name;
+      b.querySelector(".meta").textContent = s.topic + " · " + s.bank.length + " câu";
+      b.addEventListener("click", function () { selectSubject(s); });
+      el.subjectList.appendChild(b);
+    });
+    if ($("#btn-home")) $("#btn-home").addEventListener("click", function () { show(el.subject); });
+    show(el.subject);
+  }
   el.next.addEventListener("click", next);
   $("#btn-quit").addEventListener("click", function () {
-    if (window.confirm("Dừng bài và quay về màn hình chọn môn? Kết quả hiện tại sẽ không được lưu.")) show(el.subject);
+    if (window.DIRECT_SUBJECT) {
+      if (window.confirm("Làm lại bài từ đầu? Kết quả hiện tại sẽ không được lưu.")) startRound(BANK);
+    } else if (window.confirm("Dừng bài và quay về màn hình chọn môn? Kết quả hiện tại sẽ không được lưu.")) {
+      show(el.subject);
+    }
   });
   el.retryAll.addEventListener("click", function () { startRound(BANK); });
   el.retryWrong.addEventListener("click", function () {

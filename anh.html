@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Luyện tập trắc nghiệm: Tiếng Anh</title>
+  <meta name="description" content="Trắc nghiệm luyện tập Tiếng Anh -- Q_Bảo.">
+  <meta name="theme-color" content="#10212F">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+
+<body>
+  <main class="app">
+
+    <!-- Màn hình làm bài -->
+    <section id="screen-quiz" class="screen">
+      <header class="quiz-head">
+        <div class="quiz-meta">
+          <span id="counter" class="counter">Câu 1/30</span>
+          <span id="score" class="score">Đúng 0</span>
+          <button id="btn-quit" class="link" type="button">Làm lại</button>
+        </div>
+        <div id="progress" class="progress" aria-hidden="true"></div>
+      </header>
+
+      <h2 id="question" class="question"></h2>
+      <div id="options" class="options" role="group" aria-labelledby="question"></div>
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <div class="actionbar">
+        <button id="btn-next" class="btn primary" type="button" hidden>Câu tiếp theo</button>
+      </div>
+    </section>
+
+    <!-- Màn hình kết quả -->
+    <section id="screen-result" class="screen" hidden>
+      <p class="kicker">Kết quả · Tiếng Anh</p>
+      <h2 class="score-big"><span id="result-score">0</span><span class="of">/<span id="result-total">0</span></span>
+      </h2>
+      <p id="result-msg" class="lead"></p>
+
+      <div id="wrong-wrap" class="wrong-wrap" hidden>
+        <h3 class="wrong-title">Các câu cần xem lại</h3>
+        <ol id="wrong-list" class="wrong-list"></ol>
+      </div>
+
+      <div class="result-actions">
+        <button id="btn-retry-all" class="btn primary" type="button">Làm lại toàn bộ (xáo trộn)</button>
+        <button id="btn-retry-wrong" class="btn secondary" type="button" hidden>Chỉ làm lại câu sai</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="data/anh.js"></script>
+  <script>window.DIRECT_SUBJECT = { id: "anh", name: "Tiếng Anh", bank: window.QUESTIONS_ANH };</script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
